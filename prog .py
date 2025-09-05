@@ -1,3 +1,5 @@
-print("sigma")
-name=input("vad heter du?")
-Print(f"Skibidi {name}")
+import random
+times=True
+while times == True:
+    random.randint(1, 6)
+    
