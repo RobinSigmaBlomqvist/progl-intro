@@ -1,9 +1,9 @@
 import random
 t=0
 spela=True
-ran=random.randint(1,1000)
+ran=random.randint(1,1000000)
 while spela==True:
-    i=int(input('Gissa vilket nummer datorn har valt, Välj ett nummer 1-1000: '))
+    i=int(input('Gissa vilket nummer datorn har valt, Välj ett nummer 1-1000000: '))
     if i>ran:
         print('[För högt]') 
         t+=1
