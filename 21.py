@@ -54,7 +54,7 @@ while play==True:
         print('Skibtastic du vann :b')
         w+=2
     elif sum==dealer:
-        print:('Oavgjort')
+        print('Oavgjort')
         w+=1
     else:
         print('Du fuking suger balle >:(')
